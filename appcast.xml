@@ -3,6 +3,14 @@
     <channel>
         <title>NotchMaster</title>
         <item>
+            <title>0.9.4</title>
+            <pubDate>Mon, 14 Dec 2026 22:59:31 +0100</pubDate>
+            <sparkle:version>69</sparkle:version>
+            <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/DevNovium/notchmaster-releases/releases/download/v0.9.4/NotchMaster-0.9.4.dmg" length="13537094" type="application/octet-stream" sparkle:edSignature="vsTbcYYKmIP8BG30bvruO76RBz76wKwfegrcsT1m0dJA9f6xww/bkLuQL7jXcDJD7bDrxgAZQhgRBpG6Ey/KAA=="/>
+        </item>
+        <item>
             <title>0.9.3</title>
             <pubDate>Mon, 14 Dec 2026 20:06:25 +0100</pubDate>
             <sparkle:version>67</sparkle:version>
